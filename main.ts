@@ -2,9 +2,9 @@ import { chmod, mkdir, readFile, stat, writeFile } from "node:fs/promises";
 import { dirname } from "node:path";
 
 const entry =
-  "1. Set the pot base in 2 cm of cold water for 2 minutes to stop the scorching cold. " +
-  "2. Lift only the clean top layer into a fresh bowl; never scrape the dark bottom. " +
-  "3. Lay half a raw onion on top, lid on for 10 minutes to draw out the burnt odor, then remove it.";
+  "1. Kill the heat and lift only the clean upper rice onto a wide baking sheet, leaving the bottom untouched. " +
+  "2. Spread grains thin for 3 minutes so trapped smoke evaporates without steaming them soft. " +
+  "3. Toss with a knob of butter and serve.";
 
 const outPath = process.env.ENTRY_OUT || "/output/entry.txt";
 
